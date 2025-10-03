@@ -14,7 +14,8 @@ public class conversao {
         System.out.println("\nresultado");
         System.out.printf("temperatura em celsius:%2f%n°c%n",celsius);
         System.out.printf("temperaturaem em fahrenheit:%.2f%n°f%n",fahrenheit);
-        System.out.printf("temperatura em kelvin:%.2f%°k%n",kelvin);
+        System.out.printf("temperatura em kelvin:%.2f%n°k%n",kelvin);
         scanner.close();
     }
 }
+
