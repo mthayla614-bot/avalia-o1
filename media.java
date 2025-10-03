@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class media {
     static void main(String[] args) {
         Scanner scanner= new Scanner(System.in);
-        double[]notas=new double[8]
+        double[]notas=new double[8];
 
         //Receber as notas
         System.out.println("Digite as notas do aluno:");
@@ -12,17 +12,17 @@ public class media {
             notas[i]=scanner.nextDouble();
         }
         //Calcular a media bimestral
-        double bimestral1=(nota[0]+notas[1])/2;
-        double bimestral2=(nota[2]+notas[3])/2;
-        double bimestral3=(nota[4]+notas[5])/2;
-        double bimestral4=(nota[6]=notas[7])/2;
+        double bimestral1=(notas[0]+notas[1])/2;
+        double bimestral2=(notas[2]+notas[3])/2;
+        double bimestral3=(notas[4]+notas[5])/2;
+        double bimestral4=(notas[6]=notas[7])/2;
 
         //media semestral
         double semestre1=(bimestral1+bimestral2)/2;
         double semestre2=(bimestral3+bimestral4)/2;
 
         //media final
-        double media final=(semestre1+semestre2)/2;
+        double mediafinal=(semestre1+semestre2)/2;
 
         //exibir os resultados
         System.out.printf("1°bimestre:%.1f%n",bimestral1);
@@ -37,3 +37,4 @@ public class media {
         scanner.close();
     }
 }
+
